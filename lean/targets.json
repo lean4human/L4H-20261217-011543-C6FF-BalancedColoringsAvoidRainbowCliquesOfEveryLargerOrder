@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011543-C6FF-BalancedColoringsAvoidRainbowCliquesOfEveryLargerOrder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b0c678757982884ce418900f57a5e8c2478c387199087dd554b5fc862a32fea2",
+      "source": {
+        "revision": "9f062a352db281076d1215cddd54b8854327c74b",
+        "path": "README.md",
+        "sha256": "f31079dbb0b31e36ee79460da43f6c1e995845593105d3ac954ab739cecfba59",
+        "authors": [
+          "Maria Axenovich",
+          "Felix Christian Clemen"
+        ],
+        "locator": "Axenovich and Clemen, Conjecture 1.3, following the definition of the set of clique orders having arbitrarily large balanced counterexamples. Journal of Graph Theory version, second page of the article.",
+        "prior_credit": "Axenovich and Clemen proved a range of odd edge-count cases. Clemen and Wagner proved the four-vertex clique case. Kenta Kitamura supplies a public Mathlib proof for every clique order in the conjecture."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $q\\ge4$ and every lower bound $N\\ge0$, put $m=\\binom q2$. There exists an integer $n\\ge N$ with $n\\equiv1\\pmod m$ and a balanced edge coloring of $K_n$ with $m$ colors that contains no rainbow copy of $K_q$.",
+          "title": "Axenovich and Clemen’s conjecture on balanced colorings avoiding rainbow cliques",
+          "value": "The conjecture fixes the exact palette size for each clique and demands counterexamples at unbounded host orders."
+        },
+        "zh": {
+          "statement": "对每个整数 $q\\ge4$ 和每个非负整数下界 $N$，令 $m=\\binom q2$。存在整数 $n\\ge N$，满足 $n\\equiv1\\pmod m$，且完全图 $K_n$ 有一种平衡的 $m$ 色边染色，其中没有 $K_q$ 的彩虹副本。",
+          "title": "Axenovich 和 Clemen 关于避开彩虹完全图的平衡染色猜想",
+          "value": "猜想为每个完全图固定恰好等于其边数的颜色数，并要求反例的宿主图阶数无上界。"
+        }
+      }
+    }
+  }
 }
